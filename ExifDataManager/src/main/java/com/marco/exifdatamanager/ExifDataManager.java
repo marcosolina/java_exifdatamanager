@@ -122,6 +122,9 @@ public class ExifDataManager {
 
 			List<String> cmd = new ArrayList<>();
 			cmd.add(exifToolProgram.normalize().toString());
+			cmd.add("-api");
+			cmd.add("largefilesupport=1");
+			
 			if (!updating) {
 				cmd.add("-s");
 			}

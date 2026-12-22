@@ -20,6 +20,10 @@ public enum ExifTags {
 	DATE_DATE_TIME_ORIGINAL("DateTimeOriginal"), 
 	DATE_MODIFY_DATE("ModifyDate"), 
 	DATE_CREATE_DATE("CreateDate"),
+	DATE_VIDEO_MEDIA_CREATE_DATE("MediaCreateDate"),
+	DATE_VIDEO_MEDIA_MODIFY_DATE("MediaModifyDate"),
+	DATE_VIDEO_TRACK_CREATE_DATE("TrackCreateDate"),
+	DATE_VIDEO_TRACK_MODIFY_DATE("TrackModifyDate"),
     DATE_CREATION_DATE("CreationDate");
 
 	private final String exifTag;
